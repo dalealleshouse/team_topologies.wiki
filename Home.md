@@ -13,7 +13,26 @@
 
 ## Quote from _An Elegant Puzzle_
 
--
+- Organizational design gets the right people in the right places, empowers them
+  to make decisions, and then holds them accountable for their results.
+- When I have a problem that I want to solve quickly and cheaply, I start
+  thinking about process design. A problem I want to solve permanently and we have
+  time to go slow? That’s a good time to evolve your culture. However, if process
+  is too weak a force, and culture too slow, then organizational design lives
+  between those two.
+- An important property of teams is that they abstract the complexities of the
+  individuals that compose them. Teams with fewer than four individuals are a
+  sufficiently leaky abstraction that they function indistinguishably from
+  individuals.
+- Keep innovation and maintenance together. A frequent practice is to spin up a
+  new team to innovate while existing teams are bogged down in maintenance...This
+  requires very deliberate decision-making and some bravery, but in exchange
+  you’ll get higher morale and a culture of learning, and will avoid creating a
+  two-tiered class system of innovators and maintainers.
+- Teams are slotted into a continuum of four states:... falling behind...,
+  treading water..., repaying debt..., innovating...
+- The quickest path out of innovation is to be viewed as a team that builds
+  science projects, which inevitably leads to the team being defunded.
 
 ## Important Concepts
 
