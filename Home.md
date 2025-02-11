@@ -33,6 +33,28 @@
   treading water..., repaying debt..., innovating...
 - The quickest path out of innovation is to be viewed as a team that builds
   science projects, which inevitably leads to the team being defunded.
+- Adding new individuals to a team disrupts that team’s gelling process, so I’ve
+  found it much easier to have rapid growth periods for any given team, followed
+  by consolidation/gelling periods during which the team gels. The organization
+  will never stop growing, but each team will.
+- if you can avoid baking in arbitrary policy decisions that will change
+  frequently over time, then you are much more likely to be able to keep using a
+  system for the long term.
+- It’s far more reliable to get good at cheap validation than it is to get great
+  at consistently picking the right solution.
+- There are two best kinds of reorganizations: The one that solves a structural
+  problem. The one that you don’t do...There is only one worst kind of reorg:
+  the one you do because you’re avoiding a people management issue.
+- If you simply can’t imagine a world where you don’t preview everyone’s work,
+  it’s probably time to reflect a bit on what’s holding you back from letting the
+  team thrive.
+- Domineering groups significantly reduce individuals’ negative and positive
+  freedoms, and become churn factories for members. This is most common when those
+  making decisions are abstracted from the consequences of the decisions, e.g.,
+  architecture groups in which the members write little code.
+- I believe that almost every internal problem can be traced back to a missing
+  or poor relationship, and that with great relationships it is possible to come
+  together and solve almost anything.
 
 ## Important Concepts
 
@@ -64,3 +86,8 @@
 
 1. The Fracture Plane Principle (Team Topologies, 2019)
    "Split teams and systems along natural seams."
+
+1. Organizational Debt (An Elegant Puzzle, 2019)
+   "This is the organizational sibling of technical debt, and it represents
+   things like biased interview processes and inequitable compensation
+   mechanisms.""
