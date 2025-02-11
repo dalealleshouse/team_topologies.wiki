@@ -10,6 +10,22 @@
 - Cognitive load is a limiting factor for team effectiveness. Teams should be
   designed to work within their cognitive limits.
 - The interaction between teams is as important as the team structure itself.
+- Four Key Team Types:
+  1. Stream-aligned
+  1. Enabling
+  1. Complicated sub-systems
+  1. Platform
+
+## Quotes from Mythical Man Month
+
+- Adding manpower to a late software project makes it later.
+- Conceptual integrity is the most important consideration in system design.
+
+## Quotes from Design of Design
+
+- Because the design that occurs first usually fixes the organization structure,
+  the first system is almost always too slow, too big, and too awkward to work.
+- The cost of communication between people is often the dominant cost in design.
 
 ## Quote from _An Elegant Puzzle_
 
