@@ -107,3 +107,15 @@
    "This is the organizational sibling of technical debt, and it represents
    things like biased interview processes and inequitable compensation
    mechanisms.""
+
+## Personal Thoughts
+
+- Good architecture is impossible without organizational design.
+- Team design requires more technical prowess than architecture.
+- It's rare to find a authentic technical problem, it's always either a people,
+  or systemic organizational problem.
+- Organizational Design requires an in ordinate measure of personal experience
+  and a close personal connection with people. Best practice are amorphous at
+  best.
+- Functional, high preforming teams are more desirable than teams that align
+  with organizational design theory.
