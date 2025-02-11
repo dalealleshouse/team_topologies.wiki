@@ -114,8 +114,30 @@
 - Team design requires more technical prowess than architecture.
 - It's rare to find a authentic technical problem, it's always either a people,
   or systemic organizational problem.
-- Organizational Design requires an in ordinate measure of personal experience
-  and a close personal connection with people. Best practice are amorphous at
-  best.
-- Functional, high preforming teams are more desirable than teams that align
-  with organizational design theory.
+- Organizational Design requires an inordinate measure of personal experience
+  and a close personal connection with people. Best practices are context
+  dependant at best and amorphous at worst.
+- Functional, high performing teams are more desirable than teams that align
+  with organizational design theory. However, there is typically overlap between
+  the two.
+
+## Outline (Take 1)
+
+- Software Teams: The Architecture that Matters
+  - The Illusion of Purely Technical Problems
+    - Define tech problem and people problems...
+    - Question: Think about the last big software issue you faced. Was it truly
+      a technical problem, or was it an organizational/people problem?”
+    - Case in Point...
+  - Why Teams Struggle
+    - Common Pitfalls
+      - External Dependencies
+      - Lack of Ownership
+      - ...
+    - Theory
+      - Conway's Law
+      - Brooks's Law
+      - Cognitive Load Theory
+    - Exercise: Define a software system, have pairs design teams.
+  - Design High Performing Teams
+    - Four Fundamental Team Types
